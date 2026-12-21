@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "FD Trend Express REST API Server",
   "main": "index.js",
+  "engines": {
+  "node": "22.x"
+},
   "type": "commonjs",
   "scripts": {
     "start": "node index.js",
